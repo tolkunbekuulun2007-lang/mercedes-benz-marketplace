@@ -5,3 +5,4 @@ work/postgres-data/
 .env
 *.iml
 .DS_Store
+mercedes-marketplace-ocs.zip

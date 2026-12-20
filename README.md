@@ -68,8 +68,8 @@ mvn -DskipTests package
 
 JavaScript syntax can be checked with `node --check src/main/resources/static/js/app.js` and the relevant page scripts. The project has JUnit tests under `src/test`; run `mvn test` when you want to execute them.
 
-## GitHub and platform deployment
+## GitHub and OCS submission
 
 The project is prepared for local Git version control. It includes a `.gitignore`, Dockerfile and Docker Compose app/database setup. A GitHub remote repository has not been created yet; authenticate with GitHub and provide or confirm the repository owner/name before publishing.
 
-“OCS” needs a precise platform name and target requirements before platform-specific manifests can be safely added. The container image is a portable starting point. Database persistence, secrets, ingress/route, resource limits and health probes depend on the chosen platform.
+For the university OCS upload portal, use `mercedes-marketplace-ocs.zip` from the project root. It contains the source, Maven build file, migrations and setup documentation, but excludes `.git`, `target`, local database files and `.env` secrets. If the course portal requests a specific filename or additional report, follow the assignment instructions and rename/add those deliverables before upload.

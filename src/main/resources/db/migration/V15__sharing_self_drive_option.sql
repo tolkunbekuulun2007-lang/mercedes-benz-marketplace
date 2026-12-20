@@ -1,0 +1,1 @@
+ALTER TABLE sharing_vehicles ADD COLUMN without_driver BOOLEAN NOT NULL DEFAULT TRUE;

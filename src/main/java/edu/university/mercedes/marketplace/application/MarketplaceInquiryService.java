@@ -1,0 +1,9 @@
+package edu.university.mercedes.marketplace.application;
+import edu.university.mercedes.account.domain.UserAccount;import edu.university.mercedes.account.persistence.UserAccountRepository;import edu.university.mercedes.marketplace.domain.*;import edu.university.mercedes.marketplace.persistence.*;import org.springframework.security.access.AccessDeniedException;import org.springframework.security.core.Authentication;import org.springframework.stereotype.Service;import org.springframework.transaction.annotation.Transactional;import java.util.List;import java.util.UUID;
+@Service public class MarketplaceInquiryService{
+ private final MarketplaceInquiryRepository inquiries;private final MarketplaceListingRepository listings;private final UserAccountRepository accounts;
+ public MarketplaceInquiryService(MarketplaceInquiryRepository i,MarketplaceListingRepository l,UserAccountRepository a){inquiries=i;listings=l;accounts=a;}
+ @Transactional public MarketplaceInquiry send(Authentication authentication,UUID listingId,String message){UserAccount buyer=user(authentication);MarketplaceListing listing=listings.findById(listingId).filter(l->l.getStatus()==ListingStatus.VERIFIED).orElseThrow(()->new IllegalArgumentException("Verified listing not found."));if(listing.getSeller().getId().equals(buyer.getId()))throw new IllegalArgumentException("You cannot contact yourself about your own listing.");return inquiries.save(new MarketplaceInquiry(listing,buyer,message.trim()));}
+ public List<MarketplaceInquiry> inbox(Authentication authentication){UserAccount seller=user(authentication);return inquiries.inbox(seller.getId());}
+ private UserAccount user(Authentication a){if(a==null||!a.isAuthenticated()||"anonymousUser".equals(a.getPrincipal()))throw new AccessDeniedException("Sign in is required.");return accounts.findByEmailIgnoreCase(a.getName()).orElseThrow(()->new AccessDeniedException("Account not found."));}
+}

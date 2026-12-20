@@ -1,0 +1,16 @@
+html{transition:background-color .25s,color .25s}
+html[data-theme="dark"] .inventory-page{background:#101214;color:#efeee9}
+html[data-theme="dark"] .inventory-page :is(.inventory-card,.listing-form,.review-card,.account-card,.account-panel,.my-listings,.stat-tile){background:#1b1e21;color:#efeee9}
+html[data-theme="dark"] .inventory-page :is(.listing-fields input,.listing-fields textarea,.listing-fields select,.market-filters input,.market-filters select,.detail-panel input,.inquiry-form textarea,.inquiry-form select,.admin-tools select){background:#17191b;color:#efeee9;border-color:#ffffff35}
+html[data-theme="dark"] .inventory-page :is(.button,.account-submit){color:#f4f2eb;border-color:#ffffff55}
+html[data-theme="dark"] .inventory-page :is(.listing-price,.verified-badge){color:#d5bb83}
+html[data-theme="dark"] .inventory-page :is(.eyebrow-dark,.text-link){color:#d3c49f}
+html[data-theme="light"] .inventory-page{background:#f4f3ef;color:#171819}
+.site-header .icon-button,.site-header .menu-toggle{color:#f4f2ec}
+.site-header .menu-toggle span{background:currentColor}
+.admin-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.stat-tile{border:1px solid #8885;padding:20px;display:grid;gap:8px}.stat-tile strong{font-size:34px;font-weight:400;letter-spacing:-.05em}.stat-tile span{font-size:11px}
+.admin-tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.admin-tools select{max-width:100%;padding:12px}.admin-photo{width:130px;height:85px;object-fit:cover;margin:8px}
+.admin-section .listing-fields{width:100%}.admin-section .review-card form{display:grid;gap:10px}
+.photo-credit:not([hidden]){display:block;font-size:9px;color:inherit;opacity:.75;text-decoration:underline;text-underline-offset:3px;margin:5px 0}
+@media(prefers-reduced-motion:reduce){html{transition:none}}

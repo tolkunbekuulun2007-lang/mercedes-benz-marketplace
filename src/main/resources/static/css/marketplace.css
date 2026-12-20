@@ -1,0 +1,24 @@
+.hero-market-link{display:inline-block;margin-top:15px;color:#d4bd88;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.hero-market-link:hover{text-decoration:underline}
+.market-filters,.listing-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
+.market-filters{margin-bottom:20px;padding:20px 0;border-block:1px solid #8885}
+.market-filters label,.listing-fields label,.detail-panel label{display:grid;gap:7px;font-size:11px;letter-spacing:.04em}
+.market-filters input,.market-filters select,.listing-fields input,.listing-fields select,.listing-fields textarea,.detail-panel input,.inquiry-form textarea,.inquiry-form select{width:100%;min-width:0;border:1px solid #8886;border-radius:0;padding:11px;background:transparent;color:inherit;font:inherit}
+.market-filters select option,.listing-fields select option,.inquiry-form option{color:#171819;background:#f5f4f0}
+.listing-actions,.admin-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.listing-actions .button,.inquiry-entry .button{font-size:10px;min-height:36px;padding:8px 12px}
+.hub-content{padding:clamp(20px,3vw,38px)}.hub-content h2{font-size:clamp(26px,3vw,46px);font-weight:400;letter-spacing:-.055em;margin:12px 0}
+.listing-detail-title{font-size:clamp(38px,6vw,80px);font-weight:300;letter-spacing:-.06em;margin:24px 0}
+.listing-gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px 0}
+.listing-gallery img{width:min(75vw,740px);height:clamp(220px,38vw,460px);object-fit:cover;scroll-snap-align:start}
+.listing-specs{display:grid;grid-template-columns:minmax(120px,220px) 1fr;gap:0;max-width:650px;margin:25px 0}
+.listing-specs dt,.listing-specs dd{padding:12px 0;border-bottom:1px solid #8884;margin:0}
+.detail-panel{max-width:650px;padding:22px 0;border-top:1px solid #8885}.detail-panel h2{font-weight:400;letter-spacing:-.04em}
+.delivery-choice{display:flex!important;align-items:center;gap:8px!important}.delivery-choice input{width:auto!important}
+.rental-card .inquiry-form{display:grid;gap:8px}.rental-card .inquiry-form textarea{min-height:75px}
+.availability-calendar{padding:12px 0}.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px}
+.calendar-head strong{font-size:12px;font-weight:500}.calendar-nav,.calendar-day{border:1px solid #8885;background:transparent;color:inherit;cursor:pointer;padding:6px}
+.calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.calendar-weekday{text-align:center;font-size:9px;opacity:.8}
+.calendar-day{font-size:11px;min-width:0}.calendar-day:disabled{opacity:.3;cursor:not-allowed}.calendar-day.selected{background:#bca474;color:#161719}
+@media(max-width:700px){.market-filters,.listing-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.listing-gallery img{width:90vw}}
+@media(max-width:420px){.market-filters,.listing-fields{grid-template-columns:1fr}}

@@ -1,0 +1,15 @@
+.combined-mobility{padding-top:clamp(18px,3vw,42px)!important}
+.mobility-switch{display:none}
+.mobility-switch button{min-height:44px;padding:0 clamp(18px,3vw,38px);border:0;border-radius:999px;background:transparent;color:#c6c7c5;font:500 14px var(--font);cursor:pointer;transition:background .2s,color .2s}
+.mobility-switch button[aria-selected="true"]{background:#e8e5dc;color:#171819}
+.mobility-switch button:focus-visible{outline:2px solid #c2a46d;outline-offset:3px}
+#rent-panel[hidden],#sharing-panel[hidden]{display:none}
+#rent-panel>.inventory-intro{margin-top:0}
+#sharing-panel .sharing-intro{padding-top:clamp(35px,4vw,68px)}
+#sharing-panel .sharing-intro{padding-inline:clamp(20px,8%,150px)}
+#rent-panel>.inventory-content,#sharing-panel>.sharing-filter-panel,#sharing-panel>.sharing-count,#sharing-panel>.sharing-grid,#sharing-panel>.sharing-booking-history{margin-inline:clamp(20px,8%,150px)}
+html[data-theme="light"] .mobility-switch{background:#deddd8;border-color:#cccac2}
+html[data-theme="light"] .mobility-switch button{color:#454640}
+html[data-theme="light"] .mobility-switch button[aria-selected="true"]{background:#171819;color:#fff}
+@media(max-width:560px){.mobility-switch{width:100%;}.mobility-switch button{flex:1;padding:0 9px;font-size:12px}}
+@media(max-width:800px){#rent-panel>.inventory-content,#sharing-panel>.sharing-filter-panel,#sharing-panel>.sharing-count,#sharing-panel>.sharing-grid,#sharing-panel>.sharing-booking-history{margin-inline:5%}#sharing-panel .sharing-intro{padding-inline:5%}}

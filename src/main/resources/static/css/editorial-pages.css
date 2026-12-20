@@ -1,0 +1,157 @@
+/* Editorial inventory pages: warm paper canvas under the persistent black Mercedes header. */
+body.marketplace-page,
+body.inventory-page:has(#rent-panel) {
+  min-height: 100vh !important;
+  background: #f4f3ef !important;
+  color: #171819 !important;
+}
+
+body.marketplace-page .buy-main,
+body.inventory-page:has(#rent-panel) .inventory-main { background: #f4f3ef !important; }
+
+body.marketplace-page .buy-hero {
+  min-height: 0 !important;
+  padding: clamp(76px, 7vw, 108px) clamp(20px, 11%, 210px) clamp(42px, 5vw, 72px) !important;
+  border: 0 !important;
+  border-bottom: 1px solid #17181924 !important;
+  background: #f4f3ef !important;
+}
+body.marketplace-page .buy-hero-copy { max-width: 980px !important; padding: 0 !important; }
+body.marketplace-page .buy-hero-copy .eyebrow {
+  margin: 0 0 22px !important;
+  color: #777872 !important;
+  font-size: 10px !important;
+  letter-spacing: .18em !important;
+}
+body.marketplace-page .buy-hero-copy h1,
+body.inventory-page:has(#rent-panel) #rent-panel .page-caption h1,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro h1 {
+  max-width: 1000px !important;
+  margin: 0 0 22px !important;
+  color: #171819 !important;
+  font: 300 clamp(62px, 7.3vw, 108px)/1.04 var(--font) !important;
+  letter-spacing: -.075em !important;
+}
+body.marketplace-page .buy-hero-copy > p:last-child,
+body.inventory-page:has(#rent-panel) #rent-panel .page-caption > p:last-child,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro > p:last-child {
+  max-width: 680px !important;
+  margin: 0 !important;
+  color: #777872 !important;
+  font-size: clamp(14px, 1.1vw, 17px) !important;
+  line-height: 1.8 !important;
+}
+body.inventory-page:has(#rent-panel) #rent-panel > .inventory-intro:has(.page-caption) {
+  position: static !important;
+  display: block !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  margin: 0 !important;
+  padding: clamp(76px, 7vw, 108px) clamp(20px, 11%, 210px) clamp(42px, 5vw, 72px) !important;
+  overflow: visible !important;
+  border: 0 !important;
+  border-bottom: 1px solid #17181924 !important;
+  background: #f4f3ef !important;
+}
+body.inventory-page:has(#rent-panel) #rent-panel .page-caption {
+  position: static !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: #171819 !important;
+  animation: none !important;
+}
+body.inventory-page:has(#rent-panel) #rent-panel .page-caption .eyebrow,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro .eyebrow {
+  margin: 0 0 22px !important;
+  color: #777872 !important;
+  font-size: 10px !important;
+  letter-spacing: .18em !important;
+}
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro {
+  padding: clamp(76px, 7vw, 108px) clamp(20px, 11%, 210px) clamp(42px, 5vw, 72px) !important;
+  border-bottom: 1px solid #17181924 !important;
+  background: #f4f3ef !important;
+  color: #171819 !important;
+}
+body.marketplace-page .inventory-content { margin-inline: clamp(20px, 11%, 210px) !important; }
+body.marketplace-page .market-filters {
+  display: grid !important;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  gap: 13px !important;
+  margin: 0 !important;
+  padding: 20px 0 24px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #17181924 !important;
+  background: transparent !important;
+}
+body.marketplace-page .market-filters label { color: #50514c !important; }
+body.marketplace-page .market-filters :is(input, select) {
+  min-width: 0 !important;
+  border: 1px solid #b8b8b4 !important;
+  border-radius: 0 !important;
+  background: #f8f7f4 !important;
+  color: #171819 !important;
+}
+body.marketplace-page .buy-listing-action { padding: 20px 0 !important; border-bottom: 1px solid #17181924 !important; }
+body.marketplace-page .market-sell-button { border: 0 !important; border-radius: 0 !important; background: #171819 !important; color: #f3f2ef !important; }
+body.marketplace-page .listing-card,
+body.inventory-page:has(#rent-panel) #rent-panel .inventory-card,
+body.inventory-page:has(#rent-panel) #rent-panel .my-listings,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-card {
+  border: 1px solid #d0cfca !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+  color: #171819 !important;
+  box-shadow: none !important;
+}
+body.inventory-page:has(#rent-panel) #rent-panel .inventory-card-body,
+body.inventory-page:has(#rent-panel) #rent-panel .inventory-card-body h2 { color: #171819 !important; }
+body.inventory-page:has(#rent-panel) #rent-panel .inventory-card-category,
+body.inventory-page:has(#rent-panel) #rent-panel .inventory-card-description,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-edition-note,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-rates p,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-details,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-details p,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-contact,
+body.inventory-page:has(#rent-panel) #rent-panel .availability-note { color: #696a65 !important; }
+body.inventory-page:has(#rent-panel) #rent-panel .rental-rates,
+body.inventory-page:has(#rent-panel) #rent-panel .rental-details { border-color: #17181924 !important; }
+body.inventory-page:has(#rent-panel) #rent-panel .rental-rates .listing-price { color: #806943 !important; }
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-card h2,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-card-body,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-info,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-status,
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-booking-row { color: #50514c !important; }
+body.inventory-page:has(#rent-panel) #sharing-panel .sharing-prices strong { color: #806943 !important; }
+body.sharing-page { min-height:100vh !important; background:#f4f3ef !important; color:#171819 !important; }
+body.sharing-page .inventory-main { background:#f4f3ef !important; }
+body.sharing-page #sharing-panel .sharing-intro { padding:clamp(76px,7vw,108px) clamp(20px,11%,210px) clamp(42px,5vw,72px) !important; border-bottom:1px solid #17181924 !important; background:#f4f3ef !important; color:#171819 !important; }
+body.sharing-page #sharing-panel .sharing-intro .eyebrow { margin:0 0 22px !important; color:#777872 !important; font-size:10px !important; letter-spacing:.18em !important; }
+body.sharing-page #sharing-panel .sharing-intro h1 { max-width:1000px !important; margin:0 0 22px !important; color:#171819 !important; font:300 clamp(62px,7.3vw,108px)/1.04 var(--font) !important; letter-spacing:-.075em !important; }
+body.sharing-page #sharing-panel .sharing-intro > p:last-child { max-width:680px !important; margin:0 !important; color:#777872 !important; font-size:clamp(14px,1.1vw,17px) !important; line-height:1.8 !important; }
+body.sharing-page #sharing-panel .sharing-filter-panel { padding:20px 0 22px !important; border:0 !important; border-bottom:1px solid #17181924 !important; border-radius:0 !important; background:transparent !important; }
+body.sharing-page #sharing-panel .sharing-filter-panel h2,body.sharing-page #sharing-panel .sharing-filter-grid label,body.sharing-page #sharing-panel .sharing-filter-toggles label { color:#50514c !important; }
+body.sharing-page #sharing-panel .sharing-filter-grid select { border:1px solid #b8b8b4 !important; border-radius:0 !important; background:#f8f7f4 !important; color:#171819 !important; }
+body.sharing-page #sharing-panel .sharing-card,body.sharing-page #sharing-panel .sharing-booking-history { border:1px solid #d0cfca !important; border-radius:0 !important; background:#fff !important; color:#171819 !important; box-shadow:none !important; }
+body.sharing-page #sharing-panel .sharing-card h2 { color:#171819 !important; }
+body.sharing-page #sharing-panel :is(.sharing-card-body,.sharing-info,.sharing-status,.sharing-booking-row) { color:#50514c !important; }
+body.sharing-page #sharing-panel .sharing-prices strong { color:#806943 !important; }
+
+@media (max-width: 1100px) {
+  body.marketplace-page .market-filters { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 700px) {
+  body.sharing-page #sharing-panel .sharing-intro { padding:58px 7% 38px !important; }
+  body.sharing-page #sharing-panel .sharing-intro h1 { font-size:clamp(48px,11vw,70px) !important; }
+  body.marketplace-page .buy-hero,
+  body.inventory-page:has(#rent-panel) #rent-panel > .inventory-intro:has(.page-caption),
+  body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro { padding: 58px 7% 38px !important; }
+  body.marketplace-page .buy-hero-copy h1,
+  body.inventory-page:has(#rent-panel) #rent-panel .page-caption h1,
+  body.inventory-page:has(#rent-panel) #sharing-panel .sharing-intro h1 { font-size: clamp(48px, 11vw, 70px) !important; }
+  body.marketplace-page .inventory-content { margin-inline: 5% !important; }
+  body.marketplace-page .market-filters { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 11px !important; }
+}
+@media (max-width: 420px) { body.marketplace-page .market-filters { grid-template-columns: 1fr !important; } }

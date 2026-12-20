@@ -1,0 +1,7 @@
+target/
+.idea/
+work/postgres-data/
+.vscode/
+.env
+*.iml
+.DS_Store
